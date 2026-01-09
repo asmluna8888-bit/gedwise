@@ -1,1 +1,1 @@
-# gedsmart
+# gedwise
